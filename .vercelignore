@@ -1,0 +1,15 @@
+.env*
+.vercel
+.git
+**/node_modules
+.next
+*.tsbuildinfo
+*.log
+*.zip
+*.pdf
+*.doc*
+*.xlsx
+*.csv
+*.key
+*.pem
+test-results
